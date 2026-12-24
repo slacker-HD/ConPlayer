@@ -100,7 +100,7 @@ typedef struct
     InfoTag infoTags[ITAG_COUNT];  /* 信息行标签命中矩形（每帧渲染时更新） */
     WCHAR listPath[MAX_PATH];   /* 已扫描的音乐根目录（持久化） */
     WCHAR lrcDir[MAX_PATH];
-    WCHAR m3uFile[MAX_PATH];    /* 启动时导入的 M3U/M3U8（持久化） */
+    WCHAR m3uFile[MAX_PATH];    /* 启动时导入的 M3U 歌单（持久化） */
     int m3uMode;                /* 0=追加到音乐库 1=替换播放列表 */
 } App;
 

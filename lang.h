@@ -93,10 +93,10 @@
     X(HOME_OPENED,        L"已在浏览器中打开主页", L"Homepage opened in browser") \
     X(EXPORT_EMPTY,       L"列表为空，无法导出", L"List is empty, nothing to export") \
     X(EXPORT_FAIL,        L"导出失败：无法写文件", L"Export failed: cannot write file") \
-    X(EXPORT_PROMPT,      L"导出 M3U8 路径: ", L"Export M3U8 path: ") \
+    X(EXPORT_PROMPT,      L"导出 M3U 歌单路径: ", L"Export M3U playlist path: ") \
     X(EXPORTED,           L"已导出 ", L"Exported ") \
     X(EXPORT_SUFFIX,      L" 首", L" tracks") \
-    X(IMPORT_PROMPT,      L"导入 M3U/M3U8 路径: ", L"Import M3U/M3U8 path: ") \
+    X(IMPORT_PROMPT,      L"导入 M3U 歌单路径: ", L"Import M3U playlist path: ") \
     X(IMPORT_FAIL,        L"导入失败：无法读取播放列表", L"Import failed: cannot read playlist") \
     X(IMPORT_NONE,        L"播放列表里没有可导入的本地曲目", L"No local tracks found in playlist") \
     X(IMPORT_PREFIX,      L"已导入 ", L"Imported ") \
@@ -191,8 +191,8 @@
     X(L"U",            L"U",             L"下一首播放队列",       L"Next-track queue") \
     X(L"G",            L"G",             L"添加音乐目录",         L"Add music folder") \
     X(L"C",            L"C",             L"清空播放列表",         L"Clear playlist") \
-    X(L"E",            L"E",             L"导出 M3U8",           L"Export M3U8") \
-    X(L"O / Shift+O",  L"O / Shift+O",    L"导入 M3U8 替换列表 / 追加", L"Import M3U8 replace / append") \
+    X(L"E",            L"E",             L"导出 M3U 歌单",       L"Export M3U playlist") \
+    X(L"O / Shift+O",  L"O / Shift+O",    L"导入 M3U 歌单 替换 / 追加", L"Import M3U playlist replace / append") \
     X(L"[ / ]",        L"[ / ]",         L"调整分栏宽度",         L"Adjust split width") \
     X(L"W",            L"W",             L"歌词 / 曲目信息切换",   L"Toggle lyrics / track info") \
     X(L"L",            L"L",             L"查找歌词（多候选预览）", L"Search lyrics (preview candidates)") \

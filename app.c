@@ -282,7 +282,7 @@ static void InitPlaylist(App *a, const WCHAR *startDir)
         SetMsg(a, UI(ADD_DIR_HINT));
     }
     if (a->m3uFile[0] != 0)
-        ImportM3u(a, a->m3uFile, 1, 0); /* 追加模式：追加上次导入的 M3U/M3U8 */
+        ImportM3u(a, a->m3uFile, 1, 0); /* 追加模式：追加上次导入的 M3U 歌单 */
 }
 
 static void AddFolder(App *a)
@@ -321,7 +321,7 @@ static void ClearList(App *a)
     SetMsg(a, UI(LIST_CLEARED));
 }
 
-/* 导出当前列表（或过滤结果）为 UTF-8 BOM 的 M3U8 文件：
+/* 导出当前列表（或过滤结果）为 UTF-8 BOM 的 M3U 歌单：
    由用户指定目录和文件名，未写扩展名时自动补 .m3u8；曲目写绝对路径。 */
 static void ExportM3u(App *a)
 {
@@ -382,7 +382,7 @@ static void ExportM3u(App *a)
     SetMsg(a, line);
 }
 
-/* 导入 M3U/M3U8：跳过 #EXTINF 等注释与网络 URL，相对路径按 m3u 所在目录解析，
+/* 导入 M3U 歌单（.m3u / .m3u8）：跳过 #EXTINF 等注释与网络 URL，相对路径按 m3u 所在目录解析，
    找不到时再试音乐根目录；兼容 UTF-8(BOM/无 BOM) 与 GBK。
    replace=1 替换为歌单内容（保留 M3U 顺序）；replace=0 追加到当前列表并去重排序。 */
 static int ImportM3u(App *a, const WCHAR *path, int quiet, int replace)

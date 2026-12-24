@@ -24,7 +24,7 @@ typedef struct
     int infoView;               /* 右侧面板：0=歌词 1=曲目信息 */
     WCHAR musicDir[MAX_PATH];
     WCHAR lrcDir[MAX_PATH];
-    WCHAR m3uFile[MAX_PATH];    /* 启动时导入的 M3U/M3U8 播放列表 */
+    WCHAR m3uFile[MAX_PATH];    /* 启动时导入的 M3U 歌单 */
     int m3uMode;                /* 0=追加到音乐库 1=替换播放列表 */
 } Config;
 
