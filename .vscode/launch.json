@@ -1,0 +1,49 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "调试 x86 debug",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "internalConsoleOptions": "openOnSessionStart",
+            "program": "${workspaceFolder}\\build\\x86\\debug\\conplayer.exe",
+            "stopAtEntry": true,
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build x86 debug"
+        },
+        {
+            "name": "调试 x86 release",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "internalConsoleOptions": "openOnSessionStart",
+            "program": "${workspaceFolder}\\build\\x86\\release\\conplayer.exe",
+            "stopAtEntry": true,
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build x86 release"
+        },
+        {
+            "name": "调试 x64 debug",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "internalConsoleOptions": "openOnSessionStart",
+            "program": "${workspaceFolder}\\build\\x64\\debug\\conplayer.exe",
+            "stopAtEntry": true,
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build x64 debug"
+        },
+        {
+            "name": "调试 x64 release",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "internalConsoleOptions": "openOnSessionStart",
+            "program": "${workspaceFolder}\\build\\x64\\release\\conplayer.exe",
+            "stopAtEntry": true,
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build x64 release"
+        }
+    ]
+}

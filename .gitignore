@@ -1,0 +1,15 @@
+/.workbuddy/
+/build/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.res
+conplayer.ini
+conplayer.cfg
+conplayer.fav
+conplayer.recent
+conplayer.state
+conplayer.stats

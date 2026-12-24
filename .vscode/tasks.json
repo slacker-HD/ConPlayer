@@ -1,0 +1,131 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build x64 debug",
+            "type": "shell",
+            "command": "set \"VCToolsVersion=\"&&set \"VCToolsInstallDir=\"&&set \"VCToolsRedistVersion=\"&&set \"VCToolsVersionPlatformPath=\"&&set \"VCINSTALLDIR=\"&&set \"VSINSTALLDIR=\"&&set \"INCLUDE=\"&&set \"LIB=\"&&set \"LIBPATH=\"&&set \"WindowsSdkDir=\"&&set \"WindowsSDKVersion=\"&&set \"WindowsSDKLibVersion=\"&&set \"UniversalCRTSdkDir=\"&&call \"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\VsDevCmd.bat\" -arch=x64&&nmake /nologo /f Makefile ARCH=x64 CONFIG=debug",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "detail": "x64 debug (/Od with symbols) -> build\\x64\\debug\\conplayer.exe"
+        },
+        {
+            "label": "build x64 release",
+            "type": "shell",
+            "command": "set \"VCToolsVersion=\"&&set \"VCToolsInstallDir=\"&&set \"VCToolsRedistVersion=\"&&set \"VCToolsVersionPlatformPath=\"&&set \"VCINSTALLDIR=\"&&set \"VSINSTALLDIR=\"&&set \"INCLUDE=\"&&set \"LIB=\"&&set \"LIBPATH=\"&&set \"WindowsSdkDir=\"&&set \"WindowsSDKVersion=\"&&set \"WindowsSDKLibVersion=\"&&set \"UniversalCRTSdkDir=\"&&call \"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\VsDevCmd.bat\" -arch=x64&&nmake /nologo /f Makefile ARCH=x64 CONFIG=release",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "detail": "x64 release (/O1) -> build\\x64\\release\\conplayer.exe"
+        },
+        {
+            "label": "build x86 debug",
+            "type": "shell",
+            "command": "set \"VCToolsVersion=\"&&set \"VCToolsInstallDir=\"&&set \"VCToolsRedistVersion=\"&&set \"VCToolsVersionPlatformPath=\"&&set \"VCINSTALLDIR=\"&&set \"VSINSTALLDIR=\"&&set \"INCLUDE=\"&&set \"LIB=\"&&set \"LIBPATH=\"&&set \"WindowsSdkDir=\"&&set \"WindowsSDKVersion=\"&&set \"WindowsSDKLibVersion=\"&&set \"UniversalCRTSdkDir=\"&&call \"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\VsDevCmd.bat\" -arch=x86&&nmake /nologo /f Makefile ARCH=x86 CONFIG=debug",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "detail": "x86 debug (/Od with symbols) -> build\\x86\\debug\\conplayer.exe"
+        },
+        {
+            "label": "build x86 release",
+            "type": "shell",
+            "command": "set \"VCToolsVersion=\"&&set \"VCToolsInstallDir=\"&&set \"VCToolsRedistVersion=\"&&set \"VCToolsVersionPlatformPath=\"&&set \"VCINSTALLDIR=\"&&set \"VSINSTALLDIR=\"&&set \"INCLUDE=\"&&set \"LIB=\"&&set \"LIBPATH=\"&&set \"WindowsSdkDir=\"&&set \"WindowsSDKVersion=\"&&set \"WindowsSDKLibVersion=\"&&set \"UniversalCRTSdkDir=\"&&call \"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\VsDevCmd.bat\" -arch=x86&&nmake /nologo /f Makefile ARCH=x86 CONFIG=release",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "detail": "x86 release (/O1) -> build\\x86\\release\\conplayer.exe"
+        },
+        {
+            "label": "clean",
+            "type": "shell",
+            "command": "set \"VCToolsVersion=\"&&set \"VCToolsInstallDir=\"&&set \"VCToolsRedistVersion=\"&&set \"VCToolsVersionPlatformPath=\"&&set \"VCINSTALLDIR=\"&&set \"VSINSTALLDIR=\"&&set \"INCLUDE=\"&&set \"LIB=\"&&set \"LIBPATH=\"&&set \"WindowsSdkDir=\"&&set \"WindowsSDKVersion=\"&&set \"WindowsSDKLibVersion=\"&&set \"UniversalCRTSdkDir=\"&&call \"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\VsDevCmd.bat\" -arch=x64&&nmake /nologo /f Makefile clean",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "detail": "nmake clean -> remove build dir and root-level intermediates"
+        }
+    ]
+}

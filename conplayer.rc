@@ -1,0 +1,36 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "version.h"
+
+#define IDI_APP 1
+
+IDI_APP ICON "conplayer.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION APP_VERSION_NUM
+ PRODUCTVERSION APP_VERSION_NUM
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS__WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "ConPlayer"
+            VALUE "FileDescription", "ConPlayer - 终端音乐播放器"
+            VALUE "FileVersion", APP_VERSION_A
+            VALUE "InternalName", "conplayer"
+            VALUE "LegalCopyright", "Copyright (C) 2026 ConPlayer"
+            VALUE "OriginalFilename", "conplayer.exe"
+            VALUE "ProductName", "ConPlayer"
+            VALUE "ProductVersion", APP_VERSION_A
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
